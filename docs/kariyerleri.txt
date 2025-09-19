@@ -1,0 +1,805 @@
+ENFP:
+Advertising Account Manager
+Anthropologist
+Broadcast News Analyst
+Career Counselor
+Chemist
+Child Welfare Counselor
+Chiropractor
+Coach
+Computer Programmer
+Computer Systems Analyst
+Corrections Officer
+Costume Designer
+Desktop Publisher
+Dietitian/Nutritionist
+Editor
+Event Planner
+High School Guidance Counselor
+Human Resources Manager
+Insurance Agent
+Interior Designer
+Librarian
+Medical Assistant
+Musician
+Occupational Therapist
+Physical Therapist
+Public Health Educator
+Public Relations Specialist
+Social Worker
+Speech-Language Pathologist
+TV Producer
+Travel Agent
+Urban/Regional Planner
+INFP:
+Actor
+Architect
+Artist
+Bilingual Education Professor
+Career Counselor
+Child Life Specialist
+Clinical Psychologist
+Coach
+College Professor
+Composer
+Curator
+Customer Relations Manager
+Desktop Publisher
+Dietitian/Nutritionist
+Editor
+Fashion Designer
+Film Editor
+Health Technician
+Home Health Social Worker
+Human Resources Specialist
+Industrial Organization Psychologist
+Interior Designer
+Journalist
+Labor Relations Specialist
+Legal Mediator
+Librarian
+Minister/Priest
+Missionary
+Musician
+Occupational Therapist
+Physical Therapist
+Psychologist
+Public Health Educator
+Religious Worker
+Social Worker
+Special Education Teacher
+Speech-Language Pathologist
+Translator/Interpreter
+ ENFJ:
+Advertising Account Executive
+Career Counselor
+Child Welfare Worker
+Chiropractor
+Coach
+College/University Administrator
+College Professor
+Composer
+Dental Hygienist
+Desktop Publisher
+Dietitian/Nutritionist
+Director Child Care Center
+Editor
+Event Planner
+Graphic Artist
+Guidance Counselor
+Hotel Manager
+Human Resources Specialist
+Interpreter/Translator
+Librarian
+Marketing Manager
+Multimedia Producer
+Music Director
+Occupational Therapist
+Optometrist
+Probation Officer
+Psychologist
+Public Health Educator
+Public Relations Specialist
+Recreational Director
+Reporter
+Restaurant Manager
+Sales Manager
+Social Worker
+Sociologist
+Speech-Language Pathologist
+Travel Agent
+TV Producer
+Urban and Regional Planner
+Writer
+INFJ:
+Architect
+Artist
+Bilingual Education Teacher
+Career Counselor
+Child Life Specialist
+Chiropractor
+Clergy
+Coach
+Desktop Publisher
+Dietitian/Nutritionist
+Director, Social Service Agency
+Environmental Lawyer
+Exhibit Designer
+Film Editor
+Health Care Administrator
+Interior Designer
+Interpreter/Translator
+Legal Mediator
+Legislative Assistant
+Librarian
+Massage Therapist
+Medical Doctor
+Musician
+Occupational Therapist
+Pharmacist
+Photographer
+Psychologist
+Public Health Educator
+Religious Worker
+Set Designer
+Social Worker
+Special Education Teacher
+Speech-Language Pathologist
+Substance Abuse Counselor
+ENTP:
+Characteristics of ENTPs:
+Energizing
+Communicative
+Open
+Strategic
+Future-Oriented
+Objective
+Rational
+Logical
+Flexible
+Curious
+Informal
+Careers for ENTPs:
+Aeronautical Engineer
+Attorney
+Broadcast News Analyst
+Chiropractor
+Coach
+Computer Programmer
+Computer Systems Analyst
+Corrections Officer
+Desktop Publisher
+Detective
+Environmental Scientist
+Event Planner
+
+Hotel Manager
+Human Resources Manager
+Lawyer
+Optometrist
+Photographer
+Producer
+Psychologist
+Public Relations Specialist
+Real Estate Agent
+Reporter
+Speech-Language Pathologist
+Urban/Regional Planner
+INTP:
+Characteristics of INTPs:
+Quiet
+Reflective
+Strategic
+Future-Oriented
+Objective
+Rational
+Logical
+Flexible
+Curious
+Informal
+Careers for INTPs:
+Anthropologist
+Archaeologist
+Architect
+Artist
+Astronomer
+Biomedical Engineer
+College Administrator
+College Professor
+Computer Animator
+Computer Engineer
+Computer Programmer
+Computer Security Specialist
+Computer Software Designer
+Creative Writer
+Desktop Publishing Specialist
+Economist
+Entertainer/Dancer
+Financial Analyst
+Forester
+Geneticist
+Historian
+Interpreter/Translator
+Investigator
+Investment Banker
+Judge
+Lawyer
+Legal Mediator
+Mathematician
+Microbiologist
+Musician
+Network Administrator
+Neurologist
+Occupational Therapist
+Pharmacist
+Photographer
+Physicist
+Plastic Surgeon
+Psychiatrist
+Respiratory Therapist
+Veterinarian
+Web Developer
+ENTJ:
+Characteristics of ENTJs:
+Energizing
+Communicative
+Open
+Strategic
+Future-Oriented
+Objective
+Rational
+Logical
+Decisive
+Sticks to Plans
+Rigid
+Careers for ENTJs:
+Accountant
+Actor
+Advertising Account Manager
+Architect
+Chemical Engineer
+College/ University Administrator
+Database Manager
+Dentist
+Economist
+Environmental Engineer
+Human Resources Manager
+JournalistJudge
+Lawyer
+Legislative Assistant
+Network Administrator
+Personal Financial Advisor
+Photographer
+Physician
+Pilot
+Political Scientist
+Psychologist
+Sales manager
+School Principal
+INTJ:
+Characteristics of INTJs:
+Quiet
+Reflective
+Strategic
+Future-Oriented
+Objective
+Rational
+Logical
+Decisive
+Sticks to Plans
+Rigid
+Careers for INTJs:
+Aerospace Engineer
+Animator
+Anthropologist
+Architect
+Artist
+Archivist
+Astronomer
+Attorney
+Auditor
+Broadcast Engineer
+Budget Analyst
+Business Analyst
+Cardiologist
+Cardiovascular Technician
+Chemical Engineer
+Civil Engineer
+College Professor
+Computer Engineer
+Computer Programmer
+Computer Systems Analyst
+Corrections Officer
+Credit Analyst
+Curator
+Database Administrator
+Dentist
+Economist
+Electrical/Electronic Technician
+Financial Analyst
+Graphic Designer
+Human Resources Manager
+Judge
+Mathematician
+Musician
+Network Administrator
+Nuclear Engineer
+Pharmacist
+Photographer
+Physicist
+Pilot
+Psychologist
+Real Estate Appraiser
+Surgeon
+Systems Administrator
+Systems Analyst
+Teacher
+Web Developer
+ESFJ:
+Energizing
+Communicative
+Open
+Practical
+Action-Oriented
+Empathetic
+Cooperative
+Loyal
+Decisive
+Sticks to Plans
+Rigid
+Careers for ESFJs:
+Accountant
+Actor
+Aerobics Instructor
+Athletic Coach
+Bookkeeper
+Chemist
+Childcare Center Director 
+Childcare Provider 
+Cosmetologist 
+Court Reporter 
+Customer Service Representative
+Dentist
+Dental Hygienist
+Dietitian 
+Family Physician
+Flight Attendant
+Food Service Manager
+Funeral Director
+Health Care Administrator
+Hospice Worker
+Hotel Manager
+Insurance Sales Agent 
+Legal Assistant
+Licensed Practical Nurse (LPN)
+Loan Officer
+
+Medical Assistant
+Nurse
+Optometrist
+Paralegal
+Personal Fitness Trainer
+Pharmacist
+Pharmacy Technician
+Physical Therapist
+Police Detective
+Primary Care Physician
+Property Manager
+Public Relations Specialist
+Radiologic Technician
+Real Estate Broker
+Recreational Therapist
+Respiratory Therapist
+School Principal
+Secretary
+Social Worker
+Speech-Language Pathologist
+Teacher
+Translator/Interpreter
+Travel Agent
+Veterinarian
+ESTJ:
+Characteristics of ESTJs:
+Energizing
+Communicative
+Open
+Practical
+Action-Oriented
+Objective
+Rational
+Logical
+Decisive
+Sticks to Plans
+Rigid
+Careers for ESTJs:
+Accounting Internal Auditor
+Athletic Coach
+Athletic Trainer
+Auditor
+Bank Manager/Loan Officer
+Budget Analyst
+Civil Engineer
+Clergy/Minister
+Clinical Technician
+Commercial Airplane Pilot
+Computer Analyst
+Cook
+Dentist
+Funeral Director
+Industrial Engineer
+
+Insurance Agent
+Judge
+Lawyer
+Legislative Assistant
+Network Administrator
+Paralegal
+Pharmacist
+Physician
+Policeman
+Property Manager
+Public Relations Specialist
+Real Estate Agent
+Recreational Therapist
+School Principal
+Teacher
+ISFJ:
+Characteristics of ISFJs:
+Quiet
+Reflective
+Practical
+Action-Oriented
+Empathetic
+Cooperative
+Loyal
+Decisive
+Sticks to Plans
+Rigid
+Careers for ISFJs:
+Artist
+Athletic Trainer
+Biochemist
+Biologist
+Bookkeeper
+Botanist
+Computer Support Specialist
+Corrections Officer
+Curator
+Customer Service Representative
+Dental Hygienist
+Dietitian/Nutritionist
+Educational Administrator
+Physician
+Fish and Game Warden
+Funeral director
+Historian
+Home Health Aide
+Interior Decorator
+Jeweler
+Librarian/Archivist
+Massage Therapist
+Medical Technologist
+Minister
+Musician
+Nurse
+Occupational Therapist
+Optician
+Orthodontist
+Paralegal
+Pharmacist
+Real Estate Agent/Broker
+Respiratory Therapist
+Social Worker
+Speech Pathologist
+Teacher (K-12)
+Teacher (Preschool)
+Teacher (Special Education)
+Veterinarian
+ISTJ:
+Characteristics of ISTJs:
+Quiet
+Reflective
+Practical
+Action-Oriented
+Objective
+Rational
+Logical
+Decisive
+Sticks to Plans
+Rigid
+Careers for ISTJs:
+Accountant
+Actuary
+Architect
+Archivist
+Auditor
+Bank Examiner
+Biomedical Technologist
+Computer Engineer
+Computer Programmer
+Construction Manager
+Corrections Officer
+Court Clerk
+Credit Analyst
+Dentist
+EEG Technologist/Technician
+Environmental Scientist
+Estate Planner
+Exercise Physiologist
+Hardware/Software Tester
+Immigration and Customs Inspector
+Industrial Safety and Health Engineer
+Insurance Underwriter
+Judge
+Lab Technologist
+Landscape Architect
+Librarian
+Medical Records Technician
+Meteorologist
+Optometrist
+Orthodontist
+Paralegal/Legal Secretary
+Pharmacist/Pharmacy Technician
+Physician
+Pilot (Commercial)
+Police Officer/Detective
+Probation Officer
+Real Estate Agent
+School Principal
+Statistician
+Surgeon
+Systems Analyst
+Tax Preparer and Examiner
+Veterinarian
+ESFP:
+Characteristics of ESFPs:
+Energizing
+Communicative
+Open
+Practical
+Action-Oriented
+Empathetic
+Cooperative
+Loyal
+Flexible
+Curious
+Informal
+Careers for ESFPs:
+Aerobics Instructor 
+Athletic Coach
+Cardiovascular Technologist
+Chef or Head Cook
+Childcare Provider
+Corrections Officer 
+Dental Assistant
+Dental Hygienist
+Dietitian
+Dog Trainer
+Environmental Scientist
+Film Producer
+Geologist
+Home Health Aide
+Hospice Worker
+Human Resources Manager
+Insurance Agent  
+Interior Designer 
+Landscape/Grounds Manager
+Landscape Architect
+Medical Technician
+Musician
+News Anchor
+
+Occupational Therapist
+Optometrist
+Personal Fitness Trainer
+Pharmacy Technician
+Photographer
+Physician
+Podiatrist
+Police Officer
+Psychologist
+Public Relations Specialist
+Radiologic Technologist
+Real Estate Agent
+Receptionist
+Recreational Therapist
+Respiratory Therapist
+Secretary
+Social Worker
+Speech-Language Pathologist
+Team Trainer
+Travel Agent
+Veterinarian
+Veterinary Assistant
+ESTP:
+Energizing
+Communicative
+Open
+Practical
+Action-Oriented
+Objective
+Rational
+Logical
+Flexible
+Curious
+Informal
+Careers for ESTPs:
+Actor/Performer
+Air Traffic Controller
+Artist
+Auditor
+Budget Analyst
+Chef
+Chiropractor
+Civil Engineer
+Coach
+Computer Programmer
+Construction/Building Inspector
+Corrections Officer
+Dancer
+Detective
+Developer, Games
+Electrical Engineer
+Emergency Medical Technician (EMT)
+Financial Advisor
+Fitness Instructor/Trainer
+Forester
+Industrial/Mechanical Engineer
+Insurance Broker
+Insurance Fraud Investigator
+Laboratory Technologist
+Landscape Architect
+Marine Biologist 
+Musician
+News Reporter
+Paramedic
+Pharmacist
+Photographer
+Pilot
+Police Officer
+Probation Officer 
+Professional Athlete 
+Property Manager (Residential/Commercial)
+Real Estate Agent
+Respiratory Therapist 
+Sportscaster 
+Surveyor 
+Teacher (Industrial, Technical, Trade)
+Television Camera Operator
+ISFP:
+Characteristics of ISFPs:
+Quiet
+Reflective
+Practical
+Action-Oriented
+Empathetic
+Cooperative
+Loyal
+Flexible
+Curious
+Informal
+Careers for ISFPs:
+Air Traffic Controller
+Archaeologist
+Artist
+Art Therapist
+Bookkeeper
+Cartoonist or Animator
+Chef
+Coach (High School, College)
+Dancer
+Dental Hygienist
+Assistant
+Dietitian/Nutritionist
+Exercise Physiologist
+Fashion Designer
+Filmmaker
+Firefighter
+Fish and Game Warden
+Forester
+Insurance Appraiser/Examiner
+Insurance Fraud Investigator
+Interior Designer
+Jeweler
+Landscape Architect
+Legal Secretary
+Librarian
+Marine Biologist
+Medical Technician
+Museum Curator
+Musician
+Nurse
+Occupational Therapist
+Optician
+Optometrist
+Painter
+Paralegal
+Pediatrician
+Personal Fitness Trainer
+Pharmacist
+Physical Therapist
+Physician
+Pilot
+Psychologist
+Public Relations Specialist
+Recreation Worker
+Recreational Therapist
+School Administrator
+Social Worker
+Speech-Language Pathologist
+Surgeon
+Surgical Technologist
+Surveyor
+Systems Analyst
+Teacher (High School)
+Teacher (Preschool)
+Teacher (Special Education)
+Television Camera Operator
+Translator/Interpreter
+Veterinarian
+Zoologist
+ISTP:
+Characteristics of ISTPs:
+Quiet
+Reflective
+Practical
+Action-Oriented
+Objective
+Rational
+Logical
+Flexible
+Curious
+Informal
+Careers for ISTPs:
+Air Traffic Controller
+Animal Trainer
+Audiovisual Specialist
+Automotive Products Retailer
+Banker
+Carpenter
+Coach
+Commercial Artist
+Computer Engineer
+Computer Programmer
+Computer Support Specialist
+Corporate Executive
+Criminal Investigator
+Dental Assistant
+Hygienist
+Emergency Medical Technician (EMT)
+Emergency Room Physician
+Engineer (Electrical, Mechanical, Civil)
+Exercise Physiologist
+Firefighter
+Forensic Science Technician
+Home Network Installer
+Information Services Specialists/Developers
+Insurance Adjuster/ Appraiser/Examiner
+Intelligence Agent (FBI, CIA, Secret Service)
+Landscape Architect
+Lawyer/Judge
+Legal Secretary
+Marine Biologist
+Mechanic
+Medical Technician
+Military Officer
+Optometrist
+Paralegal
+Park Naturalist
+Pharmaceutical Salesperson
+Photographer
+Physical Therapist
+Pilot
+Driver
+Railroad Worker
+Police
+Corrections Officer
+Private Investigator/Detective
+Purchasing Agent/Buyer
+Respiratory Therapist
+Software Engineer
+Sports Equipment/Merchandise Sales
+Stock Broker
+Surgical Technician
+Surveyor
+Systems Analyst
